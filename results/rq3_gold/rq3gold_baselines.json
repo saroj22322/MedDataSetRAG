@@ -1,0 +1,266 @@
+{
+ "Qwen2.5-0.5B": {
+  "direct": {
+   "n": 300,
+   "acc": 0.55,
+   "ci_lo": 0.4933,
+   "ci_hi": 0.6067,
+   "parse_fail": 0.1833
+  },
+  "cot": {
+   "n": 300,
+   "acc": 0.4033,
+   "ci_lo": 0.35,
+   "ci_hi": 0.46,
+   "parse_fail": 0.17
+  },
+  "rag_proxy_k5": {
+   "n": 300,
+   "acc": 0.55,
+   "ci_lo": 0.4933,
+   "ci_hi": 0.6067,
+   "parse_fail": 0.03
+  },
+  "proxy_pos_first": {
+   "n": 300,
+   "acc": 0.6167,
+   "ci_lo": 0.56,
+   "ci_hi": 0.67,
+   "parse_fail": 0.0667
+  },
+  "proxy_pos_middle": {
+   "n": 300,
+   "acc": 0.5767,
+   "ci_lo": 0.52,
+   "ci_hi": 0.6333,
+   "parse_fail": 0.0833
+  },
+  "proxy_pos_last": {
+   "n": 300,
+   "acc": 0.5233,
+   "ci_lo": 0.4667,
+   "ci_hi": 0.58,
+   "parse_fail": 0.0933
+  }
+ },
+ "Gemma2-2B": {
+  "direct": {
+   "n": 300,
+   "acc": 0.7367,
+   "ci_lo": 0.6867,
+   "ci_hi": 0.7867,
+   "parse_fail": 0.0
+  },
+  "cot": {
+   "n": 300,
+   "acc": 0.7033,
+   "ci_lo": 0.6533,
+   "ci_hi": 0.7533,
+   "parse_fail": 0.0
+  },
+  "rag_proxy_k5": {
+   "n": 300,
+   "acc": 0.6967,
+   "ci_lo": 0.6433,
+   "ci_hi": 0.7467,
+   "parse_fail": 0.0
+  },
+  "proxy_pos_first": {
+   "n": 300,
+   "acc": 0.65,
+   "ci_lo": 0.5967,
+   "ci_hi": 0.7033,
+   "parse_fail": 0.0067
+  },
+  "proxy_pos_middle": {
+   "n": 300,
+   "acc": 0.69,
+   "ci_lo": 0.6367,
+   "ci_hi": 0.7433,
+   "parse_fail": 0.0033
+  },
+  "proxy_pos_last": {
+   "n": 300,
+   "acc": 0.68,
+   "ci_lo": 0.6267,
+   "ci_hi": 0.7333,
+   "parse_fail": 0.0
+  }
+ },
+ "Qwen2.5-3B": {
+  "direct": {
+   "n": 300,
+   "acc": 0.74,
+   "ci_lo": 0.69,
+   "ci_hi": 0.79,
+   "parse_fail": 0.0067
+  },
+  "cot": {
+   "n": 300,
+   "acc": 0.6567,
+   "ci_lo": 0.6033,
+   "ci_hi": 0.71,
+   "parse_fail": 0.0033
+  },
+  "rag_proxy_k5": {
+   "n": 300,
+   "acc": 0.63,
+   "ci_lo": 0.5767,
+   "ci_hi": 0.6867,
+   "parse_fail": 0.0067
+  },
+  "proxy_pos_first": {
+   "n": 300,
+   "acc": 0.6633,
+   "ci_lo": 0.61,
+   "ci_hi": 0.7167,
+   "parse_fail": 0.0067
+  },
+  "proxy_pos_middle": {
+   "n": 300,
+   "acc": 0.6533,
+   "ci_lo": 0.5967,
+   "ci_hi": 0.7067,
+   "parse_fail": 0.0067
+  },
+  "proxy_pos_last": {
+   "n": 300,
+   "acc": 0.65,
+   "ci_lo": 0.5967,
+   "ci_hi": 0.7033,
+   "parse_fail": 0.01
+  }
+ },
+ "Llama-3.2-3B": {
+  "direct": {
+   "n": 300,
+   "acc": 0.72,
+   "ci_lo": 0.67,
+   "ci_hi": 0.77,
+   "parse_fail": 0.0
+  },
+  "cot": {
+   "n": 300,
+   "acc": 0.77,
+   "ci_lo": 0.72,
+   "ci_hi": 0.8167,
+   "parse_fail": 0.0
+  },
+  "rag_proxy_k5": {
+   "n": 300,
+   "acc": 0.6833,
+   "ci_lo": 0.63,
+   "ci_hi": 0.7367,
+   "parse_fail": 0.0067
+  },
+  "proxy_pos_first": {
+   "n": 300,
+   "acc": 0.67,
+   "ci_lo": 0.6167,
+   "ci_hi": 0.7233,
+   "parse_fail": 0.0267
+  },
+  "proxy_pos_middle": {
+   "n": 300,
+   "acc": 0.6933,
+   "ci_lo": 0.64,
+   "ci_hi": 0.7467,
+   "parse_fail": 0.0333
+  },
+  "proxy_pos_last": {
+   "n": 300,
+   "acc": 0.7,
+   "ci_lo": 0.6467,
+   "ci_hi": 0.75,
+   "parse_fail": 0.0167
+  }
+ },
+ "Qwen2.5-7B": {
+  "direct": {
+   "n": 300,
+   "acc": 0.7367,
+   "ci_lo": 0.6867,
+   "ci_hi": 0.7867,
+   "parse_fail": 0.0
+  },
+  "cot": {
+   "n": 300,
+   "acc": 0.76,
+   "ci_lo": 0.71,
+   "ci_hi": 0.8067,
+   "parse_fail": 0.0
+  },
+  "rag_proxy_k5": {
+   "n": 300,
+   "acc": 0.6333,
+   "ci_lo": 0.58,
+   "ci_hi": 0.6867,
+   "parse_fail": 0.0
+  },
+  "proxy_pos_first": {
+   "n": 300,
+   "acc": 0.6433,
+   "ci_lo": 0.59,
+   "ci_hi": 0.6967,
+   "parse_fail": 0.0
+  },
+  "proxy_pos_middle": {
+   "n": 300,
+   "acc": 0.64,
+   "ci_lo": 0.5867,
+   "ci_hi": 0.6933,
+   "parse_fail": 0.0
+  },
+  "proxy_pos_last": {
+   "n": 300,
+   "acc": 0.65,
+   "ci_lo": 0.5967,
+   "ci_hi": 0.7033,
+   "parse_fail": 0.0033
+  }
+ },
+ "Llama-3.1-8B": {
+  "direct": {
+   "n": 300,
+   "acc": 0.74,
+   "ci_lo": 0.69,
+   "ci_hi": 0.79,
+   "parse_fail": 0.0
+  },
+  "cot": {
+   "n": 300,
+   "acc": 0.7867,
+   "ci_lo": 0.74,
+   "ci_hi": 0.83,
+   "parse_fail": 0.0
+  },
+  "rag_proxy_k5": {
+   "n": 300,
+   "acc": 0.7167,
+   "ci_lo": 0.6633,
+   "ci_hi": 0.7667,
+   "parse_fail": 0.0133
+  },
+  "proxy_pos_first": {
+   "n": 300,
+   "acc": 0.7033,
+   "ci_lo": 0.65,
+   "ci_hi": 0.7533,
+   "parse_fail": 0.0133
+  },
+  "proxy_pos_middle": {
+   "n": 300,
+   "acc": 0.7133,
+   "ci_lo": 0.6633,
+   "ci_hi": 0.7633,
+   "parse_fail": 0.0133
+  },
+  "proxy_pos_last": {
+   "n": 300,
+   "acc": 0.7267,
+   "ci_lo": 0.6767,
+   "ci_hi": 0.7767,
+   "parse_fail": 0.02
+  }
+ }
+}

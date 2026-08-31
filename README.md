@@ -15,6 +15,9 @@ Paper + repo: https://github.com/saroj22322/MedDataSetRAG
 - `smallmed_rag/` — the shared implementation the notebooks call (see below).
 - `results/` — the summary outputs (per-RQ CSV/JSON + manifests).
 - `figures/` — generated figures.
+- `notebook_executed/` — the notebooks **as executed**, with outputs/tables/figures inline
+  (read the results without running; numbers match the paper). The top-level notebooks are
+  the clean, portable copies you run to reproduce.
 - `requirements.txt` — pinned dependencies.
 
 ## What is `smallmed_rag/`?
