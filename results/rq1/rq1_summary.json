@@ -1,0 +1,115 @@
+{
+  "table": [
+    {
+      "family": "qwen2.5",
+      "model": "Qwen2.5-0.5B",
+      "params_B": 0.5,
+      "direct": 0.333,
+      "cot": 0.349,
+      "rag": 0.37,
+      "rag_minus_cot": 0.021,
+      "gap_ci": "[-0.009,0.051]",
+      "floor_ok": false,
+      "parse_fail_rag": 0.05
+    },
+    {
+      "family": "qwen2.5",
+      "model": "Qwen2.5-1.5B",
+      "params_B": 1.5,
+      "direct": 0.525,
+      "cot": 0.485,
+      "rag": 0.449,
+      "rag_minus_cot": -0.036,
+      "gap_ci": "[-0.065,-0.006]",
+      "floor_ok": true,
+      "parse_fail_rag": 0.031
+    },
+    {
+      "family": "qwen2.5",
+      "model": "Qwen2.5-3B",
+      "params_B": 3.0,
+      "direct": 0.563,
+      "cot": 0.527,
+      "rag": 0.492,
+      "rag_minus_cot": -0.035,
+      "gap_ci": "[-0.064,-0.007]",
+      "floor_ok": true,
+      "parse_fail_rag": 0.033
+    },
+    {
+      "family": "qwen2.5",
+      "model": "Qwen2.5-7B",
+      "params_B": 7.0,
+      "direct": 0.629,
+      "cot": 0.628,
+      "rag": 0.562,
+      "rag_minus_cot": -0.066,
+      "gap_ci": "[-0.093,-0.040]",
+      "floor_ok": true,
+      "parse_fail_rag": 0.011
+    },
+    {
+      "family": "llama3",
+      "model": "Llama-3.2-1B",
+      "params_B": 1.0,
+      "direct": 0.492,
+      "cot": 0.449,
+      "rag": 0.447,
+      "rag_minus_cot": -0.002,
+      "gap_ci": "[-0.032,0.027]",
+      "floor_ok": true,
+      "parse_fail_rag": 0.04
+    },
+    {
+      "family": "llama3",
+      "model": "Llama-3.2-3B",
+      "params_B": 3.0,
+      "direct": 0.613,
+      "cot": 0.622,
+      "rag": 0.585,
+      "rag_minus_cot": -0.037,
+      "gap_ci": "[-0.063,-0.009]",
+      "floor_ok": true,
+      "parse_fail_rag": 0.029
+    },
+    {
+      "family": "llama3",
+      "model": "Llama-3.1-8B",
+      "params_B": 8.0,
+      "direct": 0.648,
+      "cot": 0.689,
+      "rag": 0.627,
+      "rag_minus_cot": -0.061,
+      "gap_ci": "[-0.087,-0.036]",
+      "floor_ok": true,
+      "parse_fail_rag": 0.021
+    },
+    {
+      "family": "gemma2",
+      "model": "Gemma2-2B",
+      "params_B": 2.6,
+      "direct": 0.544,
+      "cot": 0.499,
+      "rag": 0.484,
+      "rag_minus_cot": -0.015,
+      "gap_ci": "[-0.042,0.013]",
+      "floor_ok": true,
+      "parse_fail_rag": 0.04
+    },
+    {
+      "family": "gemma2",
+      "model": "Gemma2-9B",
+      "params_B": 9.0,
+      "direct": 0.63,
+      "cot": 0.609,
+      "rag": 0.564,
+      "rag_minus_cot": -0.045,
+      "gap_ci": "[-0.070,-0.020]",
+      "floor_ok": true,
+      "parse_fail_rag": 0.043
+    }
+  ],
+  "random_chance": 0.31666666666666665,
+  "k": 5,
+  "n_questions": 1500
+}

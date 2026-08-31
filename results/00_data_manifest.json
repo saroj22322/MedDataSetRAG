@@ -1,0 +1,25 @@
+{
+  "provenance": {
+    "utc_time": "2026-07-19T18:35:49.155432+00:00",
+    "python": "3.12.3",
+    "executable": "/opt/jupyter/bin/python3",
+    "platform": "Linux-6.17.0-35-generic-x86_64-with-glibc2.39",
+    "hostname": "virtualcell",
+    "seed": 20260719,
+    "pip_freeze_sha256": "e0f164d3efd406a3d45acd029899485e86527724b0a07c1f631e7c13690b2716",
+    "torch": "2.5.1+cu124",
+    "cuda_available": true,
+    "device": "NVIDIA GeForce RTX 4090",
+    "cuda": "12.4",
+    "notebook": "00_data"
+  },
+  "subsample_size": 1500,
+  "per_dataset": {
+    "mmlu": 300,
+    "medqa": 300,
+    "medmcqa": 300,
+    "pubmedqa": 300,
+    "bioasq": 300
+  },
+  "subsample_uids_file": "/home/ubuntu/notebooks/FinalProjectInitial/data/mirage/subsample_uids.json"
+}

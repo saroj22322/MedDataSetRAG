@@ -1,0 +1,22 @@
+# --- large / regenerable data (NOT committed; rebuild via notebooks 00-01) ---
+data/
+**/hf_cache/
+*.index
+*.npy
+*.tar.gz
+*.mp4
+
+# --- secrets ---
+.hf_token*
+.env
+*.pem
+id_rsa*
+
+# --- python / jupyter cruft ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- optional heavy caches (uncomment to exclude from the repo) ---
+# results/raw/
+# results/retrieval_cache/
